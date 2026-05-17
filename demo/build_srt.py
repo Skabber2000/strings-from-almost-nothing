@@ -5,6 +5,10 @@ has a known duration. We split each beat's text into ~one-line cues, then
 distribute that beat's runtime across the cues proportionally to character
 length.
 
+The video opens with a silent TITLE scene before any narration. All cues
+are offset by SFN_TITLE_OFFSET seconds (default 9.0) so they line up with
+the audio in the assembled video.
+
 Output: demo/transcripts/strings_from_almost_nothing.en_US.srt
         (Facebook-format filename: <basename>.<locale>.srt)
 """
@@ -12,6 +16,7 @@ Output: demo/transcripts/strings_from_almost_nothing.en_US.srt
 from __future__ import annotations
 
 import json
+import os
 import re
 from datetime import timedelta
 from pathlib import Path
@@ -21,6 +26,8 @@ SCRIPT = json.loads((ROOT / "script.json").read_text())
 DURATIONS = json.loads((ROOT / "audio" / "durations.json").read_text())
 OUT_DIR = ROOT / "transcripts"
 OUT_DIR.mkdir(exist_ok=True)
+
+TITLE_OFFSET = float(os.environ.get("SFN_TITLE_OFFSET", "9.0"))
 
 
 def split_sentences(text: str) -> list[str]:
@@ -52,7 +59,7 @@ def fmt_ts(seconds: float) -> str:
 
 
 def build_srt(locale: str = "en_US") -> Path:
-    cumulative = 0.0
+    cumulative = TITLE_OFFSET   # video starts with a silent title scene
     lines_out: list[str] = []
     idx = 1
 
