@@ -1,0 +1,216 @@
+{
+  "_comment": "Cinematic Discovery-channel B-roll for 'Strings From Almost Nothing'. Generated via xAI grok-imagine-image-quality (api.x.ai/v1/images/generations). Each still becomes a Ken-Burns motion clip in ffmpeg. Aspect 16:9, 1920x1080 target. NO TEXT in any image — overlays added by Manim layer.",
+  "shots": [
+    {
+      "key": "br_title",
+      "section": "title",
+      "prompt": "Vast, slow-moving cosmic field — endless deep midnight-blue starscape with a faint distant nebula in the upper third, soft volumetric god-rays drifting from off-screen, slow particulate dust motes catching the light. Photoreal, Discovery Channel cosmic opening style, atmospheric, contemplative, no text. 16:9.",
+      "motion": "zoom_in_slow",
+      "duration": 10.0
+    },
+    {
+      "key": "br_cosmic_string_loop",
+      "section": "00_cold_open",
+      "prompt": "Hyper-realistic cinematic shot of a single luminous one-dimensional energy filament shaped like a stylised loop, glowing soft amber against a deep midnight-blue cosmic background, faint nebular dust and distant stars, ultra-shallow depth of field, volumetric light, photoreal, no text. Discovery Channel documentary aesthetic. 16:9.",
+      "motion": "zoom_in_slow",
+      "duration": 6.0
+    },
+    {
+      "key": "br_four_forces_montage",
+      "section": "01_forces",
+      "prompt": "Cinematic 4-panel split-screen, dark gaps between panels, Discovery Channel documentary style. Top-left: a single ripe red apple mid-air falling toward dewy grass, golden hour back-light through an oak tree. Top-right: extreme close-up of an antique brass magnetic compass on weathered wood, needle clearly visible pointing north, soft blue moonlight. Bottom-left: a brilliantly-lit physical model of an atomic nucleus — densely packed glowing protons and neutrons forming a cluster, photoreal, deep navy background. Bottom-right: a single bright cyan particle track curving inside a CERN-style cloud chamber, faint fog, dim ambient light. Photoreal, cinematic, no text, no labels, no equations. 16:9.",
+      "motion": "static_subtle",
+      "duration": 8.0
+    },
+    {
+      "key": "br_standard_model_grid",
+      "section": "02_two_theories",
+      "prompt": "Hyper-real cinematic visualization of a particle collision event inside the CMS detector at CERN — hundreds of colorful curving particle tracks bursting radially outward from a single central interaction point, deep blue and amber detector geometry concentric around it, photoreal, dramatic, NO text or labels. Discovery Channel documentary aesthetic. 16:9.",
+      "motion": "zoom_in_slow",
+      "duration": 12.0
+    },
+    {
+      "key": "br_spacetime_sheet",
+      "section": "02_two_theories",
+      "prompt": "Cinematic shot of a vast translucent rubber-sheet grid stretching to a star-filled horizon, deformed by an unseen mass into a deep gravitational well at centre, soft cyan grid lines glowing against deep space. Discovery-style cosmic visualisation, photoreal, no text. 16:9.",
+      "motion": "zoom_in_slow",
+      "duration": 6.0
+    },
+    {
+      "key": "br_black_hole_singularity",
+      "section": "03_breakdown",
+      "prompt": "Photoreal cinematic shot of a supermassive black hole accretion disc, blazing orange-red plasma curving above and below the event horizon by relativistic light bending, Interstellar-style gargantua framing, dark cosmic background with distant stars, ultra-detailed. No text. 16:9.",
+      "motion": "rotate_slow",
+      "duration": 8.0
+    },
+    {
+      "key": "br_vibrating_string_modes",
+      "section": "04_why_strings",
+      "prompt": "Macro cinematic shot of a single glowing thread of light suspended in vacuum, vibrating in a fundamental sinusoidal mode, soft amber bloom, deep navy background, particles of stardust drifting past in slow motion, photoreal, shallow depth of field, no text. 16:9.",
+      "motion": "pan_left",
+      "duration": 7.0
+    },
+    {
+      "key": "br_particle_collision",
+      "section": "05_setup",
+      "prompt": "Hyper-real cinematic shot of two glowing point-like particles approaching head-on along a glowing axis, with a brilliant white-blue flash at the moment of contact and four diverging energy traces in different directions, against deep cosmic black with faint Cherenkov-like blue mist. LHC-detector aesthetic. Photoreal, no text. 16:9.",
+      "motion": "zoom_in_micro",
+      "duration": 5.0
+    },
+    {
+      "key": "br_funnel_filters",
+      "section": "07_funnel",
+      "prompt": "Cinematic visualization of four stacked glowing translucent glass filter discs in vertical alignment, each tinted a different colour (cyan, indigo, gold, orange), with thousands of tiny luminous particles cascading down through them. Most particles dissolve at each filter; a single bright thread of light continues through all four and exits at the bottom. Deep space backdrop, volumetric light, photoreal, no text. 16:9.",
+      "motion": "zoom_in_slow",
+      "duration": 7.0
+    },
+    {
+      "key": "br_veneziano_writing",
+      "section": "07_veneziano",
+      "prompt": "Documentary close-up of a 1960s-era physicist's hand writing a flowing equation in fountain pen on a yellow legal pad, on a worn wooden desk lit by a single warm tungsten lamp, blackboard with chalk equations blurred in background. Photoreal, Mad-Men-era period accuracy, no text legible. 16:9.",
+      "motion": "pan_right",
+      "duration": 6.0
+    },
+    {
+      "key": "br_regge_ladder",
+      "section": "08_strings_emerge",
+      "prompt": "Cinematic visualization of a perfectly straight diagonal line of luminous spinning rings ascending across a deep navy cosmic backdrop, each ring slightly larger and faster-spinning than the previous, with motion-blur trails. Volumetric god-rays, photoreal, no text. 16:9.",
+      "motion": "pan_right_zoom_in",
+      "duration": 7.0
+    },
+    {
+      "key": "br_quad_experimental",
+      "section": "10_quad_experimental",
+      "prompt": "Documentary cinematic shot of the LIGO detector tunnel interior at dusk, polished stainless-steel vacuum pipe receding to the vanishing point, sodium-vapour warm lighting overhead, photoreal, no text, no human figures. Discovery Channel style. 16:9.",
+      "motion": "zoom_in_slow",
+      "duration": 6.0
+    },
+    {
+      "key": "br_quad_theoretical",
+      "section": "11_quad_theoretical",
+      "prompt": "Documentary cinematic shot of a sun-drenched blackboard in a tidy university office, completely covered in flowing tensor equations and Feynman diagrams written in elegant white chalk, single shaft of warm afternoon light cutting across it, photoreal, no text legible. 16:9.",
+      "motion": "pan_right",
+      "duration": 6.0
+    },
+    {
+      "key": "br_quad_unknown",
+      "section": "12_quad_unknown",
+      "prompt": "Cinematic deep-space shot of a vast dark-matter web — faintly luminous filamentary structure stretching across cosmic voids, distant galaxy clusters as glowing knots at intersections, deep midnight-blue background, photoreal, Discovery Channel cosmology aesthetic, no text. 16:9.",
+      "motion": "zoom_in_slow",
+      "duration": 6.0
+    },
+    {
+      "key": "br_quad_never",
+      "section": "13_quad_never",
+      "prompt": "Cinematic visualization of an infinite chain of translucent bubble universes drifting through a higher-dimensional void, each bubble glowing a slightly different colour to suggest different physical laws, soft volumetric haze between them, photoreal Discovery Channel multiverse aesthetic, no text. 16:9.",
+      "motion": "pan_right_zoom_in",
+      "duration": 7.0
+    },
+    {
+      "key": "br_outro_string",
+      "section": "14_outro",
+      "prompt": "Cinematic close-up of a single luminous vibrating string suspended against the deep cosmic background, slowly fading into a star-field, soft amber glow, photoreal, no text, sense of quiet awe. 16:9.",
+      "motion": "zoom_in_micro",
+      "duration": 5.0
+    },
+
+    {
+      "key": "br_four_forces_montage_b",
+      "section": "01_forces",
+      "prompt": "Cinematic 4-panel split-screen, dark gaps between panels, alternate framing of the four fundamental forces. Top-left: low wide shot of Earth's curvature seen from low orbit at dawn, soft atmospheric haze. Top-right: extreme close-up of a single iron filing arc curving around a bar magnet, microscopic, blue rim light. Bottom-left: stylised exploded view of an atomic nucleus, glowing pink-orange field lines wrapping a quark-gluon cluster. Bottom-right: a glowing blue cherenkov ring in deep dark water, particle detector aesthetic. Photoreal Discovery style, no text. 16:9.",
+      "motion": "static_subtle",
+      "duration": 12.0
+    },
+    {
+      "key": "br_spacetime_sheet_b",
+      "section": "02_two_theories",
+      "prompt": "Cinematic shot of a translucent grid sheet stretching to a horizon — but with multiple gravitational wells of different sizes scattered across it, surrounding stars and a glowing accretion disc in the distance. Photoreal cosmic visualization, soft amber/cyan tint. No text. 16:9.",
+      "motion": "pan_right_zoom_in",
+      "duration": 12.0
+    },
+    {
+      "key": "br_black_hole_singularity_b",
+      "section": "03_breakdown",
+      "prompt": "Cinematic side-view of an extreme black hole's photon sphere — Einstein ring distortion bending starlight around the event horizon, with violent fractal-like plasma streamers in red and white, ultra-detailed Interstellar-style cinematography. Slow rotation. No text. 16:9.",
+      "motion": "rotate_slow",
+      "duration": 12.0
+    },
+    {
+      "key": "br_vibrating_string_modes_b",
+      "section": "04_why_strings",
+      "prompt": "Cinematic macro of three glowing parallel string filaments suspended in vacuum, each vibrating in a different harmonic mode (1, 2, 3 anti-nodes), soft amber bloom, particles drifting past, deep navy void, shallow DOF, photoreal. 16:9.",
+      "motion": "pan_right",
+      "duration": 12.0
+    },
+    {
+      "key": "br_funnel_filters_b",
+      "section": "07_funnel",
+      "prompt": "Cinematic top-down view inside a stack of four translucent glass filter discs, looking straight through them — the single surviving bright thread of light passing through all four lenses, perfectly aligned. Cool indigo and amber light, volumetric god-rays, photoreal. 16:9.",
+      "motion": "zoom_in_micro",
+      "duration": 12.0
+    },
+    {
+      "key": "br_regge_ladder_b",
+      "section": "08_strings_emerge",
+      "prompt": "Cinematic three-quarter-angle visualization of a luminous staircase of spinning rings rising at a 30-degree angle across a deep navy cosmic backdrop, each ring slightly larger and faster than the previous, motion-blur trails forming a perfect straight ladder, volumetric god-rays. Photoreal, no text. 16:9.",
+      "motion": "pan_right_zoom_in",
+      "duration": 12.0
+    },
+    {
+      "key": "br_quad_experimental_b",
+      "section": "10_quad_experimental",
+      "prompt": "Cinematic interior of the ATLAS detector at CERN — concentric magnet rings receding into the distance, warm tungsten lights overhead, polished metal everywhere, no human figures, Discovery Channel documentary style, photoreal. 16:9.",
+      "motion": "zoom_in_slow",
+      "duration": 12.0
+    },
+    {
+      "key": "br_quad_theoretical_b",
+      "section": "11_quad_theoretical",
+      "prompt": "Cinematic close-up of a vintage leather-bound notebook on a sun-lit desk, pages filled with elegantly handwritten tensor equations and Feynman diagrams in dark blue fountain pen, soft window light, photoreal, no text legible. 16:9.",
+      "motion": "pan_left",
+      "duration": 12.0
+    },
+    {
+      "key": "br_quad_unknown_b",
+      "section": "12_quad_unknown",
+      "prompt": "Cinematic deep-space shot of the cosmic microwave background pattern — a wide-field view of the entire celestial sphere with the characteristic CMB temperature fluctuations rendered as faint speckled patterns in red and blue, Planck-satellite aesthetic, photoreal. 16:9.",
+      "motion": "pan_right",
+      "duration": 12.0
+    },
+    {
+      "key": "br_cosmic_string_loop_b",
+      "section": "00_cold_open",
+      "prompt": "Hyper-realistic cinematic shot of a glowing one-dimensional energy filament shaped as a circular loop, slowly orbiting and rotating around its own axis against deep midnight-blue cosmic background, distant nebula and faint star clusters, soft volumetric particles. Discovery Channel documentary cold-open aesthetic, no text. 16:9.",
+      "motion": "rotate_slow",
+      "duration": 12.0
+    },
+    {
+      "key": "br_particle_collision_b",
+      "section": "05_setup",
+      "prompt": "Hyper-real cinematic slow-motion of two glowing point particles approaching each other along a glowing axis, with elaborate trails of cyan and amber light spiraling around them, deep cosmic black with faint Cherenkov-blue mist. Detector-aesthetic, photoreal, no text. 16:9.",
+      "motion": "zoom_in_slow",
+      "duration": 12.0
+    },
+    {
+      "key": "br_outro_string_b",
+      "section": "14_outro",
+      "prompt": "Cinematic wide cosmic shot of dozens of luminous vibrating string filaments suspended in a vast starfield, each glowing softly in amber/orange, all slowly drifting in unison, photoreal, sense of quiet awe, no text. 16:9.",
+      "motion": "pan_right",
+      "duration": 12.0
+    },
+    {
+      "key": "br_quad_theoretical_c",
+      "section": "11_quad_theoretical",
+      "prompt": "Cinematic close-up of an open vintage physics textbook on a sun-drenched desk, pages filled with elegant typeset equations and small Feynman-diagram sketches, soft window light, particles of dust floating in the rays, photoreal, no readable text. 16:9.",
+      "motion": "pan_right_zoom_in",
+      "duration": 12.0
+    },
+    {
+      "key": "br_quad_never_b",
+      "section": "13_quad_never",
+      "prompt": "Cinematic visualization of an enormous transparent dome marking the edge of the observable universe — beyond it, total uniform darkness, while inside the dome a faint web of galaxies glows. The boundary is sharp and impassable. Photoreal Discovery Channel cosmology aesthetic, no text. 16:9.",
+      "motion": "zoom_in_slow",
+      "duration": 12.0
+    }
+  ]
+}

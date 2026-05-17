@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Manim scratch / cache
+media/
+.manim_cache/
+
+# Heavy build artifacts — re-generatable
+demo/assets/broll/*.png
+demo/assets/broll/video/*.mp4
+demo/audio/*.wav
+demo/audio/*_48k.wav
+demo/audio/music/source.mp3
+demo/audio/music/cosmic_bed.wav
+demo/build/
+sim/figures/*.mp4
+
+# Don't commit raw transcripts until released
+demo/transcripts/*.srt

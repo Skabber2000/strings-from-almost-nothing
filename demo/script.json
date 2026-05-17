@@ -1,0 +1,201 @@
+{
+  "engine": "f5-tts",
+  "_note_engine": "Pre-render with: python demo/synthesize.py (uses F5-TTS, voice-cloned, MPS on Mac).",
+  "_fallback_engine": "piper",
+  "model": "demo/voices/en_US-ryan-high.onnx",
+  "length_scale": 1.0,
+  "wpm_target": 140,
+  "beats": [
+    {
+      "key": "00_cold_open",
+      "broll": "br_cosmic_string_loop",
+      "duration": 25.0,
+      "header": "OUT OF NOTHING  —  A VIBRATION",
+      "lines": [
+        "Out of nothing… a vibration.",
+        "For fifty years, string theory has been the most elegant guess in physics — the idea that everything in the universe, from a quark to a galaxy, is built from tiny vibrating loops.",
+        "Until last year, it was just a guess. Then something remarkable happened."
+      ]
+    },
+    {
+      "key": "01_forces",
+      "broll": "br_four_forces_montage",
+      "duration": 45.0,
+      "bullets": [
+        {"t": 0.32, "text": "GRAVITY"},
+        {"t": 0.46, "text": "ELECTROMAGNETISM"},
+        {"t": 0.60, "text": "STRONG FORCE"},
+        {"t": 0.74, "text": "WEAK FORCE"}
+      ],
+      "lines": [
+        "Every experiment ever performed — from a falling apple to a particle smash at CERN — has come down to the same short list. Four forces.",
+        "Gravity, holding planets in orbit. Electromagnetism, lighting the sky. The strong force, gluing the nucleus together. And the weak force, ticking inside every radioactive atom.",
+        "Four forces. Seventeen elementary particles. That's it. That's the periodic table of the universe."
+      ]
+    },
+    {
+      "key": "02_two_theories",
+      "broll": ["br_standard_model_grid", "br_spacetime_sheet"],
+      "duration": 45.0,
+      "header": "TWO LANGUAGES  ·  ONE UNIVERSE",
+      "bullets": [
+        {"t": 0.10, "text": "QUANTUM FIELD THEORY  —  3 forces, 1 part in 10⁹"},
+        {"t": 0.45, "text": "GENERAL RELATIVITY  —  Mercury, GPS, gravitational waves"},
+        {"t": 0.78, "text": "Independently flawless. Together they don't speak."}
+      ],
+      "lines": [
+        "But it took us two separate languages to describe them. Quantum field theory for the first three forces — exact to one part in a billion. General relativity for the fourth — confirmed by Mercury, by GPS, by gravitational waves.",
+        "Both have passed every test we have ever thrown at them. Independently, they are flawless. Together, they don't speak."
+      ]
+    },
+    {
+      "key": "03_breakdown",
+      "broll": "br_black_hole_singularity",
+      "duration": 45.0,
+      "header": "WHERE THE MATH CATCHES FIRE",
+      "lines": [
+        "Push either theory hard enough — small enough distances, strong enough gravity — and the mathematics catches fire. Infinities everywhere. Probabilities greater than one.",
+        "At the centre of a black hole, or in the first ten-to-the-minus-forty-three seconds of the universe, we have no equations.",
+        "For half a century, physicists have hunted for a single framework that holds. A theory of everything."
+      ]
+    },
+    {
+      "key": "04_why_strings",
+      "broll": "br_vibrating_string_modes",
+      "duration": 35.0,
+      "bullets": [
+        {"t": 0.30, "text": "Mode 1  →  Photon"},
+        {"t": 0.42, "text": "Mode 2  →  Electron"},
+        {"t": 0.58, "text": "Mode (spin-2, massless)  →  GRAVITON"}
+      ],
+      "lines": [
+        "One candidate has stood above the rest. Replace the point particle with a short vibrating string, and something magical happens.",
+        "One vibration mode gives you a photon. Another gives you an electron. And a particular mode — spin two, massless — is what physicists call a graviton.",
+        "Quantum gravity, sitting inside the theory for free. Nobody put it there. It came along for the ride.",
+        "That's why people chase strings."
+      ]
+    },
+    {
+      "key": "05_setup",
+      "broll": "br_particle_collision",
+      "duration": 25.0,
+      "header": "REVERSE THE QUESTION",
+      "lines": [
+        "But strings were always an assumption. You started by postulating that particles were one-dimensional objects, and you worked out the consequences.",
+        "The new result reverses that arrow. Assume nothing about strings. Demand only four reasonable things from nature — and watch what happens."
+      ]
+    },
+    {
+      "key": "06_four_assumptions",
+      "broll": "br_funnel_filters",
+      "duration": 45.0,
+      "lines": [
+        "One. Probabilities must sum to one. Unitarity. The bedrock of quantum mechanics.",
+        "Two. The laws of physics don't care which inertial frame you stand in. Lorentz invariance. Einstein's relativity.",
+        "Three. At extreme energies, scattering must die away — not slowly, but faster than any power of the energy. Ultra-soft behaviour. No theory of point particles can pull this off.",
+        "Four. Whenever the formula peaks, the polynomial controlling its shape must be as simple as possible. The minimum number of zeros — no ornament.",
+        "Four constraints. Four filters."
+      ]
+    },
+    {
+      "key": "07_funnel",
+      "broll": "br_veneziano_writing",
+      "duration": 35.0,
+      "lines": [
+        "Now imagine the entire space of conceivable scattering formulas pouring into those filters from the top. You'd expect thousands of survivors. Maybe millions. The answer is two, up to a single overall scale.",
+        "The Veneziano amplitude — written by Gabriele Veneziano in 1968 to describe protons. And its closed-string sibling, the Virasoro-Shapiro amplitude — the one that contains gravity. Together, these are the only formulas that fit."
+      ]
+    },
+    {
+      "key": "08_strings_emerge",
+      "broll": "br_regge_ladder",
+      "duration": 45.0,
+      "lines": [
+        "And here is the wonderful part.",
+        "That single formula has a peak for every positive integer. Each peak is a particle. Plot them on a graph of spin against mass-squared, and they fall on a perfectly straight line. A line called a Regge trajectory.",
+        "A line is exactly what a rotating, vibrating string makes when you plot its modes. Heavier mode, faster spin — locked together by the tension of the string.",
+        "Strings were never an assumption. They emerged from the mathematics, the only thing left standing after the four filters."
+      ]
+    },
+    {
+      "key": "09_epistemic_intro",
+      "broll": "br_cosmic_string_loop",
+      "duration": 15.0,
+      "header": "SO WHERE DOES THAT LEAVE US?",
+      "lines": [
+        "So where does that leave us? In any moment of revelation in physics, it is worth being honest about what we actually have."
+      ]
+    },
+    {
+      "key": "10_quad_experimental",
+      "broll": "br_quad_experimental",
+      "duration": 25.0,
+      "bullets": [
+        {"t": 0.10, "text": "WHAT WE KNOW   ·   EXPERIMENTALLY", "color": "0xE8611A"},
+        {"t": 0.30, "text": "Standard Model  —  tested to 1 part in 10¹⁰"},
+        {"t": 0.50, "text": "General Relativity  —  LIGO, GPS, binary pulsars"},
+        {"t": 0.70, "text": "4 forces  ·  17 particles  ·  13.8 Gyr"}
+      ],
+      "lines": [
+        "What we know experimentally. The Standard Model, tested to one part in ten billion. General relativity, verified by gravitational waves, GPS satellites, and the orbits of binary pulsars. Four forces. Seventeen particles. A universe thirteen point eight billion years old.",
+        "This is the bedrock. None of it is in doubt."
+      ]
+    },
+    {
+      "key": "11_quad_theoretical",
+      "broll": "br_quad_theoretical",
+      "duration": 30.0,
+      "bullets": [
+        {"t": 0.06, "text": "WHAT WE KNOW   ·   THEORETICALLY", "color": "0xE8611A"},
+        {"t": 0.22, "text": "Strings contain gravity"},
+        {"t": 0.38, "text": "Open²  =  Closed   (KLT relation)"},
+        {"t": 0.55, "text": "S  =  ¼ · Area   (black-hole entropy)"},
+        {"t": 0.72, "text": "Bootstrap uniqueness   (2024 – 2026)"}
+      ],
+      "lines": [
+        "What we know theoretically. That string theory contains gravity for free. That open strings squared give closed strings — gauge theory squared gives gravity. That black-hole entropy equals one-quarter of the area of the horizon. And now — that the simplest string amplitudes are the unique solutions to four physical assumptions.",
+        "These are theorems, proven for four particles colliding at the lowest order. Real, but narrow. Not yet weighed in any laboratory."
+      ]
+    },
+    {
+      "key": "12_quad_unknown",
+      "broll": "br_quad_unknown",
+      "duration": 25.0,
+      "bullets": [
+        {"t": 0.06, "text": "WHAT WE DON'T KNOW   ·   YET", "color": "0xE8611A"},
+        {"t": 0.22, "text": "Dark matter?   Dark energy?"},
+        {"t": 0.38, "text": "What happens inside a black hole?"},
+        {"t": 0.54, "text": "Matter vs antimatter asymmetry?"},
+        {"t": 0.70, "text": "Which of  10⁵⁰⁰  string vacua is ours?"}
+      ],
+      "lines": [
+        "What we don't know — yet. What dark matter is. What dark energy is. What happens inside a black hole. Why the universe contains more matter than antimatter. Whether the neutrino is its own antiparticle. Whether nature chose one string vacuum out of a landscape of ten to the five hundred.",
+        "These questions are open, but they are not unanswerable. We are still looking."
+      ]
+    },
+    {
+      "key": "13_quad_never",
+      "broll": "br_quad_never",
+      "duration": 25.0,
+      "bullets": [
+        {"t": 0.06, "text": "WHAT WE MAY  ·  NEVER KNOW", "color": "0xE8611A"},
+        {"t": 0.25, "text": "Beyond the cosmic horizon"},
+        {"t": 0.45, "text": "Other universes  ·  other laws"},
+        {"t": 0.65, "text": "A microscope sharp enough to see a string"}
+      ],
+      "lines": [
+        "And what we may never know. Whether anything exists beyond the boundary of our cosmic horizon. Whether other universes are out there with different laws of physics. Whether we can ever build a microscope sharp enough to see a single string — a billion billion times smaller than a proton.",
+        "Some answers are not just unknown. They may be unknowable. And there is a strange kind of peace in admitting that."
+      ]
+    },
+    {
+      "key": "14_outro",
+      "broll": "br_outro_string",
+      "duration": 10.0,
+      "header": "STRINGS  FROM  ALMOST  NOTHING",
+      "lines": [
+        "Strings from almost nothing. Cheung, Hillman, Remmen — Caltech, NYU, Barcelona. Two thousand twenty-four. Two thousand twenty-six. The map of the unknown is shrinking, one theorem at a time."
+      ]
+    }
+  ]
+}
